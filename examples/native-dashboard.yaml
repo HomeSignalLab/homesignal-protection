@@ -1,0 +1,46 @@
+title: "Protection"
+views:
+  -
+    title: "Protection"
+    path: "protection"
+    icon: "mdi:shield-home-outline"
+    cards:
+      -
+        type: "alarm-panel"
+        entity: "alarm_control_panel.example_partition"
+        name: "Alarm controls"
+        states:
+          - "arm_home"
+          - "arm_away"
+      -
+        type: "entities"
+        title: "Doors & windows"
+        show_header_toggle: false
+        entities:
+          -
+            entity: "binary_sensor.example_door"
+            name: "Entry door"
+          -
+            entity: "binary_sensor.example_door_battery"
+          -
+            entity: "binary_sensor.example_door_unreachable"
+          -
+            entity: "binary_sensor.example_door_tamper"
+          -
+            entity: "binary_sensor.example_window"
+            name: "Window"
+          -
+            entity: "sensor.example_window_battery_level"
+      -
+        type: "entities"
+        title: "Locks & panel devices"
+        show_header_toggle: false
+        entities:
+          -
+            entity: "lock.example_lock"
+            name: "Entry lock"
+          -
+            entity: "sensor.example_lock_battery"
+          -
+            entity: "binary_sensor.example_panel_ac"
+            name: "Panel AC status"

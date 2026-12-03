@@ -1,0 +1,32 @@
+title: "Protection"
+views:
+  -
+    title: "Protection"
+    path: "protection"
+    icon: "mdi:shield-home-outline"
+    cards:
+      -
+        type: "custom:qolsys-protection-card"
+        alarm: "alarm_control_panel.example_partition"
+        contacts:
+          -
+            entity: "binary_sensor.example_door"
+            name: "Entry door"
+            kind: "door"
+            battery: "binary_sensor.example_door_battery"
+            trouble:
+              - "binary_sensor.example_door_unreachable"
+              - "binary_sensor.example_door_tamper"
+          -
+            entity: "binary_sensor.example_window"
+            name: "Window"
+            kind: "window"
+            battery: "sensor.example_window_battery_level"
+        devices:
+          -
+            entity: "lock.example_lock"
+            name: "Entry lock"
+            battery: "sensor.example_lock_battery"
+          -
+            entity: "binary_sensor.example_panel_ac"
+            name: "Panel AC status"

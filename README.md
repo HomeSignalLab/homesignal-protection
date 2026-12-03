@@ -1,12 +1,15 @@
-<p align="center"><img src="docs/banner.svg" alt="Qolsys + Home Assistant — local control, thoughtfully presented" width="900"></p>
+<p align="center"><img src="docs/banner.svg" alt="HomeSignal Lab — independent home automation" width="900"></p>
 
-<h1 align="center">🛡️ Qolsys × Home Assistant</h1>
+<h1 align="center">🛡️ HomeSignal Lab</h1>
+<p align="center">A community guide for compatible Qolsys panels and Home Assistant.</p>
 <p align="center"><strong>Your panel. Your sensors. One clear view.</strong></p>
 <p align="center">⚡ Local connection &nbsp; · &nbsp; 🔐 Native alarm controls &nbsp; · &nbsp; 📱 Phone-friendly design</p>
 <p align="center">A practical local-connection guide and a portable Protection dashboard for Home Assistant.</p>
 <p align="center"><a href="docs/SETUP.md">Set up the panel</a> · <a href="docs/DASHBOARD.md">Import Protection</a> · <a href="docs/TROUBLESHOOTING.md">Troubleshoot</a> · <a href="https://paypal.me/mjgandhi">Support the project</a></p>
 
 ---
+
+> **Independent community project.** Not affiliated with, sponsored by, or endorsed by Qolsys, Johnson Controls, Home Assistant / the Open Home Foundation, or the upstream integration authors. Product names identify compatibility only.
 
 ## 🛡️ Protection, without the clutter
 
@@ -56,7 +59,7 @@ The custom card delegates arm/disarm to HA's native alarm-panel card. It stores 
 
 ## 📚 The field guide
 
-[Setup](docs/SETUP.md) · [Dashboard import](docs/DASHBOARD.md) · [Compatibility](docs/COMPATIBILITY.md) · [Troubleshooting](docs/TROUBLESHOOTING.md) · [Verification](docs/VERIFICATION.md) · [Privacy](docs/PRIVACY.md)
+[Setup](docs/SETUP.md) · [Dashboard import](docs/DASHBOARD.md) · [Compatibility](docs/COMPATIBILITY.md) · [Troubleshooting](docs/TROUBLESHOOTING.md) · [Verification](docs/VERIFICATION.md) · [Privacy](docs/PRIVACY.md) · [Names & licenses](docs/LEGAL.md)
 
 ## 🤝 Built on great community work
 
@@ -66,4 +69,4 @@ This project's original code and documentation are MIT licensed. Contributions s
 
 ## ☕ Support the project
 
-If this guide saves you time, [you can support its development through PayPal](https://paypal.me/mjgandhi). Donations are optional; the guide and code remain free. PayPal displays the recipient's profile information when you visit its payment page.
+If this guide saves you time, [you can support its development through PayPal](https://paypal.me/mjgandhi). Donations support HomeSignal Lab’s independent work, not the panel vendor or upstream integration authors. Donations are optional; the guide and code remain free. PayPal displays the recipient's profile information when you visit its payment page.
